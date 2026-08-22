@@ -1,0 +1,7 @@
+# generate virtual environment for python library
+
+# To activate it in PowerShell, run: .\\venv\\Scripts\\Activate
+# dafür wieder Set-ExecutionPolicy RemoteSigned -> J,
+# wieder ändern Set-ExecutionPolicy Restricted -> J
+# Test Get-ExecutionPolicy
+
